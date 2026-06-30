@@ -1,0 +1,5 @@
+xjhav.com {
+    handle /collinear* {
+        reverse_proxy app:80
+    }
+}

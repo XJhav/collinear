@@ -1,0 +1,89 @@
+{
+  "ork": {
+    "id": "ork",
+    "name": "Blue Point",
+    "hp": 2.0,
+    "speed": 0.5,
+    "damage": 1,
+    "special": "none",
+    "sprite": "enemy_ork"
+  },
+  "ghost": {
+    "id": "ghost",
+    "name": "Silver Point",
+    "hp": 6.0,
+    "speed": 0.5,
+    "damage": 1,
+    "special": "pierce",
+    "sprite": "enemy_ghost"
+  },
+  "goblin": {
+    "id": "goblin",
+    "name": "Purple Point",
+    "hp": 8.0,
+    "speed": 0.75,
+    "damage": 1,
+    "special": "none",
+    "sprite": "enemy_goblin"
+  },
+  "golem": {
+    "id": "golem",
+    "name": "Gray Mass",
+    "hp": 30.0,
+    "speed": 0.25,
+    "damage": 1,
+    "special": "none",
+    "sprite": "enemy_golem"
+  },
+  "armored_goblin": {
+    "id": "armored_goblin",
+    "name": "Iron Point",
+    "hp": 20.0,
+    "speed": 0.4,
+    "damage": 2,
+    "special": "spawn_on_death",
+    "spawnOnDeath": "goblin",
+    "sprite": "enemy_armored_goblin"
+  },
+  "healer": {
+    "id": "healer",
+    "name": "Pink Point",
+    "hp": 20.0,
+    "speed": 0.3,
+    "damage": 1,
+    "special": "heal_aura",
+    "healRadius": 0.5,
+    "healPerSecond": 2.0,
+    "sprite": "enemy_healer"
+  },
+  "wizard": {
+    "id": "wizard",
+    "name": "Indigo Point",
+    "hp": 40.0,
+    "speed": 0.4,
+    "damage": 3,
+    "special": "speed_boost",
+    "speedMultiplier": 2.0,
+    "sprite": "enemy_wizard"
+  },
+  "ork_boss": {
+    "id": "ork_boss",
+    "name": "Big Green Point",
+    "hp": 40.0,
+    "speed": 0.25,
+    "damage": 3,
+    "special": "spawn_ork",
+    "spawnInterval": 3.0,
+    "spawnType": "ork",
+    "sprite": "enemy_ork_boss"
+  },
+  "goblin_boss": {
+    "id": "goblin_boss",
+    "name": "Big Red Point",
+    "hp": 100.0,
+    "speed": 0.5,
+    "damage": 5,
+    "special": "none",
+    "sprite": "enemy_goblin_boss"
+  }
+}

@@ -1,0 +1,33 @@
+[
+  { "id": "num_0",    "label": "0",        "type": "number",   "rarity": "common",    "weight": 0, "exclusions": [], "value": 0 },
+  { "id": "num_1",    "label": "1",        "type": "number",   "rarity": "common",    "weight": 1, "exclusions": [], "value": 1 },
+  { "id": "num_2",    "label": "2",        "type": "number",   "rarity": "common",    "weight": 1, "exclusions": [], "value": 2 },
+  { "id": "num_n1",   "label": "-1",       "type": "number",   "rarity": "common",    "weight": 1, "exclusions": [], "value": -1 },
+  { "id": "num_n2",   "label": "-2",       "type": "number",   "rarity": "common",    "weight": 1, "exclusions": [], "value": -2 },
+  { "id": "num_3",    "label": "3",        "type": "number",   "rarity": "common",    "weight": 2, "exclusions": [], "value": 3 },
+  { "id": "num_n3",   "label": "-3",       "type": "number",   "rarity": "common",    "weight": 2, "exclusions": [], "value": -3 },
+  { "id": "num_5",    "label": "5",        "type": "number",   "rarity": "uncommon",  "weight": 4, "exclusions": [], "value": 5 },
+  { "id": "num_half", "label": "0.5",      "type": "number",   "rarity": "uncommon",  "weight": 1, "exclusions": [], "value": 0.5 },
+  { "id": "var_x",    "label": "x",        "type": "number",   "rarity": "uncommon",  "weight": 1, "exclusions": ["x=", "r="], "valueType": "x" },
+  { "id": "var_y",    "label": "y",        "type": "number",   "rarity": "uncommon",  "weight": 1, "exclusions": ["y=", "r="], "valueType": "y" },
+  { "id": "var_tmod", "label": "(t%3)",    "type": "number",   "rarity": "rare",      "weight": 1, "exclusions": [], "valueType": "tmod3" },
+  { "id": "var_tdiv", "label": "(t/5)",    "type": "number",   "rarity": "legendary", "weight": 5, "exclusions": [], "valueType": "tdiv5" },
+
+  { "id": "unary_sin",   "label": "sin(_)",  "type": "unary", "rarity": "uncommon",  "weight": 1, "exclusions": [], "op": "sin" },
+  { "id": "unary_paren", "label": "(_)",     "type": "unary", "rarity": "uncommon",  "weight": 1, "exclusions": [], "op": "paren" },
+  { "id": "unary_neg",   "label": "-(_)",    "type": "unary", "rarity": "uncommon",  "weight": 1, "exclusions": [], "op": "neg" },
+  { "id": "unary_3sin",  "label": "3sin(_)", "type": "unary", "rarity": "rare",      "weight": 3, "exclusions": [], "op": "3sin" },
+  { "id": "unary_ceil",  "label": "ceil(_)", "type": "unary", "rarity": "rare",      "weight": 2, "exclusions": [], "op": "ceil" },
+  { "id": "unary_2pow",  "label": "2^(_)",   "type": "unary", "rarity": "legendary", "weight": 8, "exclusions": [], "op": "2pow" },
+
+  { "id": "bin_sub",  "label": "-", "type": "binary", "rarity": "common",    "weight": 2, "exclusions": [], "op": "sub" },
+  { "id": "bin_add",  "label": "+", "type": "binary", "rarity": "uncommon",  "weight": 2, "exclusions": [], "op": "add" },
+  { "id": "bin_mul",  "label": "*", "type": "binary", "rarity": "rare",      "weight": 5, "exclusions": [], "op": "mul" },
+  { "id": "bin_div",  "label": "/", "type": "binary", "rarity": "rare",      "weight": 1, "exclusions": [], "op": "div" },
+  { "id": "bin_pow",  "label": "^", "type": "binary", "rarity": "legendary", "weight": 8, "exclusions": [], "op": "pow" },
+
+  { "id": "cap2",    "label": "Cap+2",  "displayLabel": "+2 cap", "type": "consumable", "rarity": "common",   "weight": 0, "exclusions": [], "consumableType": "capacity", "amount": 2 },
+  { "id": "cap3",    "label": "Cap+3",  "displayLabel": "+3 cap", "type": "consumable", "rarity": "uncommon", "weight": 0, "exclusions": [], "consumableType": "capacity", "amount": 3 },
+  { "id": "hp3",     "label": "HP+3",   "displayLabel": "+3 HP",  "type": "consumable", "rarity": "uncommon", "weight": 0, "exclusions": [], "consumableType": "castleHp",  "amount": 3 },
+  { "id": "cap5",    "label": "Cap+5",  "displayLabel": "+5 cap", "type": "consumable", "rarity": "rare",     "weight": 0, "exclusions": [], "consumableType": "capacity", "amount": 5 }
+]

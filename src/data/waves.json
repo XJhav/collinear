@@ -1,0 +1,458 @@
+[
+  {
+    "wave": 1,
+    "spawnInterval": 2.0,
+    "enemies": [
+      {
+        "type": "ork",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "wave": 2,
+    "spawnInterval": 2,
+    "enemies": [
+      {
+        "type": "ork",
+        "count": 5
+      },
+      {
+        "type": "ghost",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "wave": 3,
+    "spawnInterval": 2,
+    "enemies": [
+      {
+        "type": "ork",
+        "count": 5
+      },
+      {
+        "type": "ghost",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "wave": 4,
+    "spawnInterval": 1.5,
+    "enemies": [
+      {
+        "type": "goblin",
+        "count": 4
+      },
+      {
+        "type": "ghost",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "wave": 5,
+    "spawnInterval": 1.5,
+    "enemies": [
+      {
+        "type": "ork",
+        "count": 8
+      },
+      {
+        "type": "goblin",
+        "count": 4
+      },
+      {
+        "type": "ork_boss",
+        "count": 1
+      }
+    ],
+    "isBossWave": true,
+    "bossNote": "First Ork Boss"
+  },
+  {
+    "wave": 6,
+    "spawnInterval": 1.5,
+    "enemies": [
+      {
+        "type": "goblin",
+        "count": 5
+      },
+      {
+        "type": "ghost",
+        "count": 4
+      },
+      {
+        "type": "ork",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "wave": 7,
+    "spawnInterval": 1.4,
+    "enemies": [
+      {
+        "type": "goblin",
+        "count": 6
+      },
+      {
+        "type": "golem",
+        "count": 2
+      },
+      {
+        "type": "ghost",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "wave": 8,
+    "spawnInterval": 1.4,
+    "enemies": [
+      {
+        "type": "armored_goblin",
+        "count": 2
+      },
+      {
+        "type": "goblin",
+        "count": 6
+      },
+      {
+        "type": "ork",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "wave": 9,
+    "spawnInterval": 1.3,
+    "enemies": [
+      {
+        "type": "healer",
+        "count": 1
+      },
+      {
+        "type": "goblin",
+        "count": 6
+      },
+      {
+        "type": "ork",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "wave": 10,
+    "spawnInterval": 1.3,
+    "enemies": [
+      {
+        "type": "golem",
+        "count": 3
+      },
+      {
+        "type": "armored_goblin",
+        "count": 3
+      },
+      {
+        "type": "healer",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "wave": 11,
+    "spawnInterval": 1.2,
+    "enemies": [
+      {
+        "type": "ork_boss",
+        "count": 1
+      },
+      {
+        "type": "goblin",
+        "count": 8
+      },
+      {
+        "type": "ghost",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "wave": 12,
+    "spawnInterval": 1.2,
+    "enemies": [
+      {
+        "type": "healer",
+        "count": 2
+      },
+      {
+        "type": "armored_goblin",
+        "count": 4
+      },
+      {
+        "type": "goblin",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "wave": 13,
+    "spawnInterval": 1.1,
+    "enemies": [
+      {
+        "type": "golem",
+        "count": 4
+      },
+      {
+        "type": "healer",
+        "count": 2
+      },
+      {
+        "type": "ghost",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "wave": 14,
+    "spawnInterval": 1.1,
+    "enemies": [
+      {
+        "type": "armored_goblin",
+        "count": 5
+      },
+      {
+        "type": "ork_boss",
+        "count": 1
+      },
+      {
+        "type": "healer",
+        "count": 2
+      },
+      {
+        "type": "goblin",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "wave": 15,
+    "spawnInterval": 1.0,
+    "enemies": [
+      {
+        "type": "goblin_boss",
+        "count": 1
+      },
+      {
+        "type": "armored_goblin",
+        "count": 4
+      },
+      {
+        "type": "ork",
+        "count": 8
+      }
+    ],
+    "isBossWave": true,
+    "bossNote": "First Goblin Boss"
+  },
+  {
+    "wave": 16,
+    "spawnInterval": 1.0,
+    "enemies": [
+      {
+        "type": "golem",
+        "count": 5
+      },
+      {
+        "type": "healer",
+        "count": 3
+      },
+      {
+        "type": "armored_goblin",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "wave": 17,
+    "spawnInterval": 1.0,
+    "enemies": [
+      {
+        "type": "wizard",
+        "count": 1
+      },
+      {
+        "type": "goblin",
+        "count": 10
+      },
+      {
+        "type": "ork",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "wave": 18,
+    "spawnInterval": 0.9,
+    "enemies": [
+      {
+        "type": "goblin_boss",
+        "count": 1
+      },
+      {
+        "type": "healer",
+        "count": 3
+      },
+      {
+        "type": "ghost",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "wave": 19,
+    "spawnInterval": 0.9,
+    "enemies": [
+      {
+        "type": "ork_boss",
+        "count": 2
+      },
+      {
+        "type": "armored_goblin",
+        "count": 5
+      },
+      {
+        "type": "healer",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "wave": 20,
+    "spawnInterval": 0.9,
+    "enemies": [
+      {
+        "type": "wizard",
+        "count": 2
+      },
+      {
+        "type": "goblin_boss",
+        "count": 1
+      },
+      {
+        "type": "golem",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "wave": 21,
+    "spawnInterval": 0.8,
+    "enemies": [
+      {
+        "type": "goblin_boss",
+        "count": 2
+      },
+      {
+        "type": "healer",
+        "count": 4
+      },
+      {
+        "type": "armored_goblin",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "wave": 22,
+    "spawnInterval": 0.8,
+    "enemies": [
+      {
+        "type": "wizard",
+        "count": 2
+      },
+      {
+        "type": "ork_boss",
+        "count": 2
+      },
+      {
+        "type": "golem",
+        "count": 5
+      },
+      {
+        "type": "healer",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "wave": 23,
+    "spawnInterval": 0.8,
+    "enemies": [
+      {
+        "type": "goblin_boss",
+        "count": 2
+      },
+      {
+        "type": "wizard",
+        "count": 2
+      },
+      {
+        "type": "armored_goblin",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "wave": 24,
+    "spawnInterval": 0.7,
+    "enemies": [
+      {
+        "type": "goblin_boss",
+        "count": 3
+      },
+      {
+        "type": "ork_boss",
+        "count": 3
+      },
+      {
+        "type": "healer",
+        "count": 4
+      },
+      {
+        "type": "wizard",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "wave": 25,
+    "spawnInterval": 0.7,
+    "enemies": [
+      {
+        "type": "wizard",
+        "count": 1
+      },
+      {
+        "type": "goblin_boss",
+        "count": 3
+      },
+      {
+        "type": "ork_boss",
+        "count": 3
+      },
+      {
+        "type": "healer",
+        "count": 4
+      },
+      {
+        "type": "golem",
+        "count": 5
+      }
+    ],
+    "isBossWave": true,
+    "bossNote": "First Wizard - Final Wave"
+  }
+]
